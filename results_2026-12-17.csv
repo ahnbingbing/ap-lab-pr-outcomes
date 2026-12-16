@@ -1,0 +1,7 @@
+group,all,merged,closed_without_merge,open,merged_with_approving_review,check_sum_matches
+GitHub Copilot,58685,42081,8274,8330,1864,True
+Devin,52461,38252,5187,9022,4951,True
+Claude,11927,10150,1106,671,1390,True
+Cursor,27925,5415,3283,19227,953,True
+Jules,10582,4926,2760,2896,501,True
+Human (bots excluded),27238798,23622450,2237636,1378711,1792465,False

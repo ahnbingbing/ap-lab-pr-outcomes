@@ -1,0 +1,275 @@
+{
+ "collected_at_utc": "2026-12-16T16:25:33+00:00",
+ "created_range": [
+  "2026-10-01",
+  "2026-10-31"
+ ],
+ "queries": [
+  {
+   "group": "GitHub Copilot",
+   "state": "all",
+   "query": "is:pr author:app/copilot-swe-agent created:2026-10-01..2026-10-31",
+   "total_count": 58685,
+   "incomplete_results": false
+  },
+  {
+   "group": "GitHub Copilot",
+   "state": "merged",
+   "query": "is:pr author:app/copilot-swe-agent is:merged created:2026-10-01..2026-10-31",
+   "total_count": 42081,
+   "incomplete_results": false
+  },
+  {
+   "group": "GitHub Copilot",
+   "state": "closed_without_merge",
+   "query": "is:pr author:app/copilot-swe-agent is:unmerged is:closed created:2026-10-01..2026-10-31",
+   "total_count": 8274,
+   "incomplete_results": false
+  },
+  {
+   "group": "GitHub Copilot",
+   "state": "open",
+   "query": "is:pr author:app/copilot-swe-agent is:open created:2026-10-01..2026-10-31",
+   "total_count": 8330,
+   "incomplete_results": false
+  },
+  {
+   "group": "GitHub Copilot",
+   "state": "merged_with_approving_review",
+   "query": "is:pr author:app/copilot-swe-agent is:merged review:approved created:2026-10-01..2026-10-31",
+   "total_count": 1864,
+   "incomplete_results": false
+  },
+  {
+   "group": "Devin",
+   "state": "all",
+   "query": "is:pr author:app/devin-ai-integration created:2026-10-01..2026-10-31",
+   "total_count": 52461,
+   "incomplete_results": false
+  },
+  {
+   "group": "Devin",
+   "state": "merged",
+   "query": "is:pr author:app/devin-ai-integration is:merged created:2026-10-01..2026-10-31",
+   "total_count": 38252,
+   "incomplete_results": false
+  },
+  {
+   "group": "Devin",
+   "state": "closed_without_merge",
+   "query": "is:pr author:app/devin-ai-integration is:unmerged is:closed created:2026-10-01..2026-10-31",
+   "total_count": 5187,
+   "incomplete_results": false
+  },
+  {
+   "group": "Devin",
+   "state": "open",
+   "query": "is:pr author:app/devin-ai-integration is:open created:2026-10-01..2026-10-31",
+   "total_count": 9022,
+   "incomplete_results": false
+  },
+  {
+   "group": "Devin",
+   "state": "merged_with_approving_review",
+   "query": "is:pr author:app/devin-ai-integration is:merged review:approved created:2026-10-01..2026-10-31",
+   "total_count": 4951,
+   "incomplete_results": false
+  },
+  {
+   "group": "Claude",
+   "state": "all",
+   "query": "is:pr author:app/claude created:2026-10-01..2026-10-31",
+   "total_count": 11927,
+   "incomplete_results": false
+  },
+  {
+   "group": "Claude",
+   "state": "merged",
+   "query": "is:pr author:app/claude is:merged created:2026-10-01..2026-10-31",
+   "total_count": 10150,
+   "incomplete_results": false
+  },
+  {
+   "group": "Claude",
+   "state": "closed_without_merge",
+   "query": "is:pr author:app/claude is:unmerged is:closed created:2026-10-01..2026-10-31",
+   "total_count": 1106,
+   "incomplete_results": false
+  },
+  {
+   "group": "Claude",
+   "state": "open",
+   "query": "is:pr author:app/claude is:open created:2026-10-01..2026-10-31",
+   "total_count": 671,
+   "incomplete_results": false
+  },
+  {
+   "group": "Claude",
+   "state": "merged_with_approving_review",
+   "query": "is:pr author:app/claude is:merged review:approved created:2026-10-01..2026-10-31",
+   "total_count": 1390,
+   "incomplete_results": false
+  },
+  {
+   "group": "Cursor",
+   "state": "all",
+   "query": "is:pr author:app/cursor created:2026-10-01..2026-10-31",
+   "total_count": 27925,
+   "incomplete_results": false
+  },
+  {
+   "group": "Cursor",
+   "state": "merged",
+   "query": "is:pr author:app/cursor is:merged created:2026-10-01..2026-10-31",
+   "total_count": 5415,
+   "incomplete_results": false
+  },
+  {
+   "group": "Cursor",
+   "state": "closed_without_merge",
+   "query": "is:pr author:app/cursor is:unmerged is:closed created:2026-10-01..2026-10-31",
+   "total_count": 3283,
+   "incomplete_results": false
+  },
+  {
+   "group": "Cursor",
+   "state": "open",
+   "query": "is:pr author:app/cursor is:open created:2026-10-01..2026-10-31",
+   "total_count": 19227,
+   "incomplete_results": false
+  },
+  {
+   "group": "Cursor",
+   "state": "merged_with_approving_review",
+   "query": "is:pr author:app/cursor is:merged review:approved created:2026-10-01..2026-10-31",
+   "total_count": 953,
+   "incomplete_results": false
+  },
+  {
+   "group": "Jules",
+   "state": "all",
+   "query": "is:pr author:app/google-labs-jules created:2026-10-01..2026-10-31",
+   "total_count": 10582,
+   "incomplete_results": false
+  },
+  {
+   "group": "Jules",
+   "state": "merged",
+   "query": "is:pr author:app/google-labs-jules is:merged created:2026-10-01..2026-10-31",
+   "total_count": 4926,
+   "incomplete_results": false
+  },
+  {
+   "group": "Jules",
+   "state": "closed_without_merge",
+   "query": "is:pr author:app/google-labs-jules is:unmerged is:closed created:2026-10-01..2026-10-31",
+   "total_count": 2760,
+   "incomplete_results": false
+  },
+  {
+   "group": "Jules",
+   "state": "open",
+   "query": "is:pr author:app/google-labs-jules is:open created:2026-10-01..2026-10-31",
+   "total_count": 2896,
+   "incomplete_results": false
+  },
+  {
+   "group": "Jules",
+   "state": "merged_with_approving_review",
+   "query": "is:pr author:app/google-labs-jules is:merged review:approved created:2026-10-01..2026-10-31",
+   "total_count": 501,
+   "incomplete_results": false
+  },
+  {
+   "group": "Human (bots excluded)",
+   "state": "all",
+   "query": "is:pr -author:app/dependabot -author:app/renovate -author:app/github-actions -author:app/pre-commit-ci -author:app/allcontributors -author:app/imgbot -author:app/snyk-bot -author:app/mergify -author:app/copilot-swe-agent -author:app/devin-ai-integration -author:app/claude -author:app/cursor -author:app/google-labs-jules created:2026-10-01..2026-10-31",
+   "total_count": 27238798,
+   "incomplete_results": false
+  },
+  {
+   "group": "Human (bots excluded)",
+   "state": "merged",
+   "query": "is:pr -author:app/dependabot -author:app/renovate -author:app/github-actions -author:app/pre-commit-ci -author:app/allcontributors -author:app/imgbot -author:app/snyk-bot -author:app/mergify -author:app/copilot-swe-agent -author:app/devin-ai-integration -author:app/claude -author:app/cursor -author:app/google-labs-jules is:merged created:2026-10-01..2026-10-31",
+   "total_count": 23622450,
+   "incomplete_results": false
+  },
+  {
+   "group": "Human (bots excluded)",
+   "state": "closed_without_merge",
+   "query": "is:pr -author:app/dependabot -author:app/renovate -author:app/github-actions -author:app/pre-commit-ci -author:app/allcontributors -author:app/imgbot -author:app/snyk-bot -author:app/mergify -author:app/copilot-swe-agent -author:app/devin-ai-integration -author:app/claude -author:app/cursor -author:app/google-labs-jules is:unmerged is:closed created:2026-10-01..2026-10-31",
+   "total_count": 2237636,
+   "incomplete_results": false
+  },
+  {
+   "group": "Human (bots excluded)",
+   "state": "open",
+   "query": "is:pr -author:app/dependabot -author:app/renovate -author:app/github-actions -author:app/pre-commit-ci -author:app/allcontributors -author:app/imgbot -author:app/snyk-bot -author:app/mergify -author:app/copilot-swe-agent -author:app/devin-ai-integration -author:app/claude -author:app/cursor -author:app/google-labs-jules is:open created:2026-10-01..2026-10-31",
+   "total_count": 1378711,
+   "incomplete_results": false
+  },
+  {
+   "group": "Human (bots excluded)",
+   "state": "merged_with_approving_review",
+   "query": "is:pr -author:app/dependabot -author:app/renovate -author:app/github-actions -author:app/pre-commit-ci -author:app/allcontributors -author:app/imgbot -author:app/snyk-bot -author:app/mergify -author:app/copilot-swe-agent -author:app/devin-ai-integration -author:app/claude -author:app/cursor -author:app/google-labs-jules is:merged review:approved created:2026-10-01..2026-10-31",
+   "total_count": 1792465,
+   "incomplete_results": false
+  }
+ ],
+ "rows": [
+  {
+   "group": "GitHub Copilot",
+   "all": 58685,
+   "merged": 42081,
+   "closed_without_merge": 8274,
+   "open": 8330,
+   "merged_with_approving_review": 1864,
+   "check_sum_matches": true
+  },
+  {
+   "group": "Devin",
+   "all": 52461,
+   "merged": 38252,
+   "closed_without_merge": 5187,
+   "open": 9022,
+   "merged_with_approving_review": 4951,
+   "check_sum_matches": true
+  },
+  {
+   "group": "Claude",
+   "all": 11927,
+   "merged": 10150,
+   "closed_without_merge": 1106,
+   "open": 671,
+   "merged_with_approving_review": 1390,
+   "check_sum_matches": true
+  },
+  {
+   "group": "Cursor",
+   "all": 27925,
+   "merged": 5415,
+   "closed_without_merge": 3283,
+   "open": 19227,
+   "merged_with_approving_review": 953,
+   "check_sum_matches": true
+  },
+  {
+   "group": "Jules",
+   "all": 10582,
+   "merged": 4926,
+   "closed_without_merge": 2760,
+   "open": 2896,
+   "merged_with_approving_review": 501,
+   "check_sum_matches": true
+  },
+  {
+   "group": "Human (bots excluded)",
+   "all": 27238798,
+   "merged": 23622450,
+   "closed_without_merge": 2237636,
+   "open": 1378711,
+   "merged_with_approving_review": 1792465,
+   "check_sum_matches": false
+  }
+ ]
+}
