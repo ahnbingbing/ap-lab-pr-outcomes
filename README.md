@@ -1,5 +1,7 @@
 # AP.Lab | AX Insight Report 재현 자료: 공개 저장소의 AI agent PR 처리 상태
 
+[English](README.en.md)
+
 「AI 전환은 무엇으로 평가해야 하는가」(AP.Lab, 2026)의 Exhibit 4(p5)를 재현하는 자료입니다.
 
 ## 구성
