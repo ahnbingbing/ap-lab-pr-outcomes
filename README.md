@@ -4,6 +4,11 @@
 
 「AI 전환은 무엇으로 평가해야 하는가」(AP.Lab, 2026)의 Exhibit 4(p5)를 재현하는 자료입니다.
 
+## 보고서
+
+- 한국어(원본): [report/AP-Lab_AX-Insight-Report_2026-12_KO.pdf](report/AP-Lab_AX-Insight-Report_2026-12_KO.pdf)
+- 영어: [report/AP-Lab_AX-Insight-Report_2026-12_EN.pdf](report/AP-Lab_AX-Insight-Report_2026-12_EN.pdf)
+
 ## 구성
 
 | 파일 | 내용 |
@@ -11,6 +16,7 @@
 | `gh_pr_outcomes.py` | 집계 script. GitHub Search API를 호출해 그룹별·상태별 PR 건수를 집계 |
 | `results_2026-12-17.json` | 원자료. 실행한 검색 조건 전체, 쿼리별 `total_count`와 `incomplete_results`, 수집 시각 |
 | `results_2026-12-17.csv` | 그룹별 집계표 |
+| `report/` | 보고서 전문 PDF(한국어, 영어) |
 | `README.md` | 방법, 계정 목록, 검증 방법, 한계 |
 
 ## 실행 방법

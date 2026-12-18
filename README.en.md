@@ -4,6 +4,11 @@
 
 This repository reproduces Exhibit 4 (p. 5) of "How Should AI Transformation Be Evaluated" (AP.Lab, 2026; report in Korean).
 
+## The report
+
+- English: [report/AP-Lab_AX-Insight-Report_2026-12_EN.pdf](report/AP-Lab_AX-Insight-Report_2026-12_EN.pdf)
+- Korean (original): [report/AP-Lab_AX-Insight-Report_2026-12_KO.pdf](report/AP-Lab_AX-Insight-Report_2026-12_KO.pdf)
+
 ## Contents
 
 | File | Content |
@@ -11,6 +16,7 @@ This repository reproduces Exhibit 4 (p. 5) of "How Should AI Transformation Be 
 | `gh_pr_outcomes.py` | Counting script. Calls the GitHub Search API and counts PRs per group and state |
 | `results_2026-12-17.json` | Raw data: every search query executed, `total_count` and `incomplete_results` per query, collection time |
 | `results_2026-12-17.csv` | Aggregated table per group |
+| `report/` | The full report as PDF, in English and Korean |
 | `README.md` / `README.en.md` | Method, account lists, checks, limitations (Korean / English) |
 
 ## How to run
